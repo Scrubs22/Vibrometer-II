@@ -5017,7 +5017,7 @@
 	)
 	(text "Vibrometer - II"
 		(exclude_from_sim no)
-		(at 82.55 22.352 0)
+		(at 80.518 21.844 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5079,6 +5079,18 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "533a4b2f-ea88-4639-8a5c-c7466fb80df3")
+	)
+	(junction
+		(at 25.4 147.32)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "57147607-063d-42f0-ab55-1e525c7cfcc1")
+	)
+	(junction
+		(at 34.29 144.78)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5a4dc0b7-31f3-4771-a79d-efe4ad86f786")
 	)
 	(junction
 		(at 40.64 115.57)
@@ -5888,6 +5900,16 @@
 	)
 	(wire
 		(pts
+			(xy 30.48 135.89) (xy 34.29 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "71250eb7-1f6e-4e0a-a16d-c695e8756907")
+	)
+	(wire
+		(pts
 			(xy 26.67 46.99) (xy 26.67 54.61)
 		)
 		(stroke
@@ -6268,6 +6290,16 @@
 	)
 	(wire
 		(pts
+			(xy 25.4 135.89) (xy 25.4 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a988aca1-a41f-4f68-bfb3-991ded474562")
+	)
+	(wire
+		(pts
 			(xy 63.5 149.86) (xy 63.5 157.48)
 		)
 		(stroke
@@ -6575,6 +6607,16 @@
 			(type default)
 		)
 		(uuid "db54b4e8-f3d0-4fcf-941e-945ef78028cf")
+	)
+	(wire
+		(pts
+			(xy 34.29 135.89) (xy 34.29 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dc682310-a492-4739-b44c-121b8622eb6d")
 	)
 	(wire
 		(pts
@@ -8853,6 +8895,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C_Small")
+		(at 27.94 135.89 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5819b255-4786-4e25-8c2c-113b8a192eed")
+		(property "Reference" "C7"
+			(at 28.194 138.43 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100uF"
+			(at 27.94 133.35 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+			(at 27.94 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 27.94 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 17.78 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "45ea1aa4-7e7e-4942-a8b8-3c217d2efa59")
+		)
+		(pin "2"
+			(uuid "256bace5-4283-4e68-bb92-4ea3eb4af35b")
+		)
+		(instances
+			(project "PCB_SCHEM_MAIN(V-II)"
+				(path "/0aa7e137-bf3e-4eb2-8323-46b959a8f056"
+					(reference "C7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Memory_Flash:MX25L3233FM1")
 		(at 119.38 171.45 270)
 		(unit 1)
@@ -9305,7 +9426,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Battery:BatteryHolder_ComfortableElectronic_CH273-2450_1x2450"
+		(property "Footprint" "Battery:BatteryHolder_Keystone_3009_1x2450"
 			(at 29.464 147.32 90)
 			(hide yes)
 			(show_name no)
