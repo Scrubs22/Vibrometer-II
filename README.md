@@ -1,7 +1,7 @@
 > ⚠️ **Status: Work in Progress (WIP)**  
 > This project is actively being developed and is currently in the development phase. The hardware schematics, 3D enclosures, and firmware files are subject to frequent changes until a complete, fully tested working prototype is validated. Use with caution!
 
-![Current 3D view of the Vibrometer-II](Photos/PCB_Complete_View.PNG)
+[Current 3D view of the Vibrometer-II](Photos/PCB_Complete_View.PNG)
 Most recent version of the vibrometer
 
 # Vibrometer-II
@@ -20,7 +20,7 @@ To overcome these constraints, **Vibrometer-II** implements a much cleaner and f
 
 ## Technical Specifications: 
 
-The **Vibrometer-II** uses the *LSM6DS3* as its main IMU, and the *RP2040* as the MCU. For memory, two *MX25L3233FM1* each featuring 4MB or storage.
+The **Vibrometer-II** uses the *LSM6DS3* as its main IMU, and the *RP2040* as the MCU. For memory, two *MX25L3233FM1* each featuring 4MB of storage.
 
 ### Individual Specifications:
 
